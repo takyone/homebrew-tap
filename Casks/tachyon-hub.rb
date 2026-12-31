@@ -1,10 +1,10 @@
 # frozen_string_literal: true
 
 cask "tachyon-hub" do
-  version "0.1.0"
-  sha256 "f1827abc65c19f54b14906ec8aafea2ad4d363f04502f52dec98997c2d0e32ee"
+  version "0.1.1"
+  sha256 "80188277be2eff1f1153a743bf8a6f3982602046e6e11a46774d1268e473459f"
 
-  url "https://github.com/takyone/tachyon-suite/releases/download/v#{version}/TachyonHub-#{version}-arm64.zip"
+  url "https://github.com/takyone/tachyon-suite/releases/download/hub-v#{version}/TachyonHub-#{version}-arm64.zip"
   name "TachyonHub"
   desc "Local-first launcher, disk/screenshot tool, and Agent-First MCP hub"
   homepage "https://github.com/takyone/tachyon-suite/tree/main/apps/tachyon-hub"

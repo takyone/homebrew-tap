@@ -2,7 +2,7 @@
 
 cask "tachyon-bar" do
   version "0.1.0"
-  sha256 :no_check
+  sha256 "cdcc5cf81158adaf3601517dda05682c626f6275fc15a8c69eeb78d0333b45b9"
 
   url "https://github.com/takyone/tachyon-suite/releases/download/v#{version}/TachyonBar-#{version}-arm64.zip"
   name "TachyonBar"

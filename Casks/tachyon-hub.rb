@@ -2,7 +2,7 @@
 
 cask "tachyon-hub" do
   version "0.1.0"
-  sha256 :no_check
+  sha256 "f1827abc65c19f54b14906ec8aafea2ad4d363f04502f52dec98997c2d0e32ee"
 
   url "https://github.com/takyone/tachyon-suite/releases/download/v#{version}/TachyonHub-#{version}-arm64.zip"
   name "TachyonHub"

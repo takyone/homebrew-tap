@@ -2,7 +2,7 @@
 
 cask "tachyon-notch" do
   version "0.1.0"
-  sha256 :no_check
+  sha256 "7aaf11693f7b90e195da7f70a3069a5c1eef7151b4a5f3569d5e024fc899570a"
 
   url "https://github.com/takyone/tachyon-suite/releases/download/v#{version}/TachyonNotch-#{version}-arm64.zip"
   name "TachyonNotch"

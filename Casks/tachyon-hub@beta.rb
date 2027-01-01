@@ -1,0 +1,32 @@
+# frozen_string_literal: true
+
+cask "tachyon-hub@beta" do
+  version "0.1.2-beta.1"
+  sha256 "f48135abf2ce25d996d2f997cf7a4f7183c36c238ed51be24358e01c58d380e3"
+
+  url "https://github.com/takyone/tachyon-suite/releases/download/hub-v#{version}/TachyonHub-#{version}-arm64.zip"
+  name "TachyonHub"
+  desc "Local-first launcher, disk/screenshot tool, and Agent-First MCP hub"
+  homepage "https://github.com/takyone/tachyon-suite/tree/main/apps/tachyon-hub"
+
+  livecheck do
+    url "https://github.com/takyone/tachyon-suite"
+    regex(/^(?:hub-)?v?(\d+(?:\.\d+)+(?:-(?:alpha|beta|rc)\.\d+)?)$/i)
+    strategy :github_releases
+  end
+
+  conflicts_with cask: "tachyon-hub"
+  depends_on arch: :arm64
+  depends_on macos: :sonoma
+
+  app "TachyonHub.app"
+  binary "#{appdir}/TachyonHub.app/Contents/MacOS/tachyon-hub", target: "tyhub"
+
+  uninstall quit: "dev.takyone.tachyon-hub"
+
+  zap trash: [
+    "~/.config/tachyon-hub",
+    "~/Library/Application Support/TachyonHub",
+    "~/Library/Caches/dev.takyone.tachyon-hub",
+  ]
+end
